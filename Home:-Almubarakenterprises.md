@@ -1,0 +1,5 @@
+Welcome to the Olabode-s-files wiki!   <p class="lead">The Almubarak mordern method of Business and Advertisement is designed to promote market and make Buying and Selling easier for the peaple both locally and internationally </p>
+                <p>This website is also made it easier to train peaple how to make Shea Butter and also how to design website in HTML, Wordpress, Bootstrap, e.t.c. directly on the internet.</p>
+                <p>Before you can able to partisepate in training, you must have compute or android phone and internet. </p>
+                <p>Inorder to help you promote your business , you just need to give us your the pictures or video coverage of your products or items that you are about to promote then we shall upload them to the internet which would being viewing on internet all over the world.</p>
+                <p>The advertisement through the internet make it easier for Buyers and Sellers over the world to locate each others.</p>
