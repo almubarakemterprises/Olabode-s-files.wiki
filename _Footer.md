@@ -1,0 +1,1 @@
+   <p>Shea Butter, Shea kernels Nuts, Cashew Nuts Pure Honey, e.t.c. are amongs our selling products both locally and internationally. Thanks You for your Patronising.</p>
