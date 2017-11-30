@@ -1,5 +1,4 @@
-![](file:///storage/emulated/0/My%20business%20web/almubarak-post.html)1<!DOCTYPE html>
-<html lang="en">
+![](file:///storage/emulated/0/My%20business%20web/almubarak-post
 
 <head>
 
@@ -302,6 +301,3 @@
     <!-- Bootstrap Core JavaScript -->
     <script src="js/bootstrap.min.js"></script>
 
-</body>
-
-</html>
